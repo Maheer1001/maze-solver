@@ -1,6 +1,6 @@
 # maze-solver
 
-A Python maze runner. It loads a maze from a file, explores it with a wall-following runner, and finds the shortest path between two cells, then writes the exploration log and path statistics to disk.
+A Python maze runner. It loads a maze from a file, explores it with a wall-following runner, then shortens the explored route between two cells by cutting out loops, and writes the exploration log and path statistics to disk.
 
 > Coursework for the University of Southampton Year 1 Programming module (2024–25).
 
@@ -8,7 +8,7 @@ A Python maze runner. It loads a maze from a file, explores it with a wall-follo
 
 - `maze.py` represents the maze as a grid of cells, each with `N/E/S/W` wall flags. It can create mazes, add horizontal and vertical walls, and query dimensions and walls.
 - `runner.py` is a runner with a position and orientation. It can turn, move forward, sense walls and explore a maze.
-- `maze_runner.py` is the command-line entry point. It parses maze files, validates input, searches for the shortest path, and writes `exploration.csv` and `statistics.txt`.
+- `maze_runner.py` is the command-line entry point. It parses maze files, validates input, shortens the runner's route by cutting out loops, and writes `exploration.csv` and `statistics.txt`.
 
 ## Prerequisites
 
